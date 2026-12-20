@@ -1,8 +1,12 @@
 
 ![](preview.png)
 
-# Cronometro
+# Stopwatch
 
-## Descrizione
+## Description
 
-Un piccolo e semplice cronometro con un solo tasto "AVVIA" che mostra ore, minuti e secondi, senza i centesimi o millesimi. Creato per sperimentare con "setInterval()"
+A small and simple stopwatch featuring a single "START" button.
+
+It displays elapsed time in hours, minutes, and seconds, without centiseconds or milliseconds.
+
+Created as a hands-on experiment with JavaScript's `setInterval()` function.
